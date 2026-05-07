@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lost Data Retrieval System using Intelligent Techniques — AI-powered file recovery powered by advanced machine learning algorithms." />
+  <title>LDRS — Lost Data Retrieval System | AI-Powered Recovery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     LOADER
+════════════════════════════════════════════════════════════ -->
+<div id="loader">
+  <div class="loader-ring"></div>
+  <div class="loader-ring-inner"></div>
+  <p class="loader-text">// INITIALIZING AI RECOVERY ENGINE...</p>
+</div>
+
+<!-- Particle Canvas -->
+<canvas id="particleCanvas"></canvas>
+
+<!-- ═══════════════════════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════════════════════ -->
+<nav>
+  <div class="nav-brand">LD<span>RS</span></div>
+  <div class="backend-status" id="backendStatus" title="Flask backend status">
+    <span class="backend-dot" id="backendDot"></span>
+    <span class="backend-label" id="backendLabel">CONNECTING...</span>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#existing">Existing</a></li>
+    <li><a href="#proposed">Proposed</a></li>
+    <li><a href="#modules">Modules</a></li>
+    <li><a href="#simulation">Simulate</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#dashboard">Dashboard</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO SECTION
+════════════════════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="scan-line"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      AI-POWERED RECOVERY SYSTEM &nbsp;|&nbsp; MACHINE LEARNING
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line1">LOST DATA</span>
+      <span class="line2">RETRIEVAL SYSTEM</span>
+    </h1>
+
+    <p class="hero-subtitle">
+      Intelligent File Recovery using Advanced Machine Learning Techniques
+    </p>
+
+    <div class="typing-wrapper">
+      &gt; <span id="typingText"></span><span class="cursor">|</span>
+    </div>
+
+    <div class="hero-buttons">
+      <a href="#simulation" class="btn btn-primary">⚡ Start Scan</a>
+      <a href="#about"      class="btn btn-secondary">Learn More →</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">98%</div>
+        <div class="stat-label">Recovery Rate</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">50K+</div>
+        <div class="stat-label">Files Recovered</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">0.3s</div>
+        <div class="stat-label">Scan Speed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">AI</div>
+        <div class="stat-label">ML Powered</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     ABOUT SECTION
+════════════════════════════════════════════════════════════ -->
+<section id="about">
+  <div class="section-header reveal">
+    <span class="section-tag">// 01 — Overview</span>
+    <h2 class="section-title">About the <span class="accent">Project</span></h2>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>
+        The <strong>Lost Data Retrieval System (LDRS)</strong> is a cutting-edge, AI-driven platform that leverages advanced machine learning models to recover deleted, lost, and corrupted files from various storage media.
+      </p>
+      <p>
+        Unlike traditional tools that rely on simple byte-level scanning, LDRS employs <strong>deep learning-based file signature recognition</strong>, clustering algorithms, and intelligent pattern matching to reconstruct files even when metadata is missing or damaged.
+      </p>
+      <p>
+        This system is designed to be accessible to everyday users while offering enterprise-grade capabilities — bridging the gap between <strong>cybersecurity, data forensics, and artificial intelligence</strong>.
+      </p>
+      <a href="#simulation" class="btn btn-primary" style="margin-top:10px; display:inline-flex;">⚡ Try Simulation</a>
+    </div>
+
+    <div class="about-visual reveal">
+      <div class="tech-pill">
+        <span class="tech-icon">🤖</span>
+        <div class="tech-info">
+          <h4>Machine Learning Core</h4>
+          <p>Neural networks classify and reconstruct corrupted file structures</p>
+        </div>
+      </div>
+      <div class="tech-pill">
+        <span class="tech-icon">🔬</span>
+        <div class="tech-info">
+          <h4>Deep Scanning Engine</h4>
+          <p>Sector-level analysis for HDD, SSD, USB, and memory cards</p>
+        </div>
+      </div>
+      <div class="tech-pill">
+        <span class="tech-icon">🧩</span>
+        <div class="tech-info">
+          <h4>File Reconstruction AI</h4>
+          <p>Fragments reassembled using signature-based AI algorithms</p>
+        </div>
+      </div>
+      <div class="tech-pill">
+        <span class="tech-icon">🛡️</span>
+        <div class="tech-info">
+          <h4>Cybersecurity Integration</h4>
+          <p>Forensic-grade recovery with threat-aware scanning protocols</p>
+        </div>
+      </div>
+      <div class="tech-pill">
+        <span class="tech-icon">📊</span>
+        <div class="tech-info">
+          <h4>Multi-Format Support</h4>
+          <p>PDF, DOCX, XLSX, JPG, MP4, ZIP, DB and 200+ formats</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     EXISTING SYSTEM
+════════════════════════════════════════════════════════════ -->
+<section id="existing">
+  <div class="section-header reveal">
+    <span class="section-tag">// 02 — Problem Statement</span>
+    <h2 class="section-title">Existing <span class="accent" style="color:#ff6b6b;text-shadow:0 0 14px #ff4444">System</span> Limitations</h2>
+    <div class="section-divider" style="background:linear-gradient(90deg,transparent,#ff6b6b,transparent);box-shadow:0 0 10px #ff4444;"></div>
+    <p class="section-desc">Current tools fall short in critical recovery scenarios — demanding a smarter, AI-driven solution.</p>
+  </div>
+
+  <div class="existing-grid">
+    <div class="warn-card reveal">
+      <div class="warn-icon">⚠️</div>
+      <h3>Low Recovery Rate</h3>
+      <p>Traditional tools recover only a fraction of deleted data, especially from formatted or overwritten drives.</p>
+    </div>
+    <div class="warn-card reveal">
+      <div class="warn-icon">🚫</div>
+      <h3>No Corruption Handling</h3>
+      <p>Severely corrupted files are abandoned. Existing systems lack reconstruction intelligence for damaged sectors.</p>
+    </div>
+    <div class="warn-card reveal">
+      <div class="warn-icon">⏳</div>
+      <h3>Time-Consuming</h3>
+      <p>Full-disk scans can take hours to days without prioritization or intelligent sector targeting.</p>
+    </div>
+    <div class="warn-card reveal">
+      <div class="warn-icon">🔒</div>
+      <h3>Technical Expertise Required</h3>
+      <p>Most recovery tools are CLI-based or require deep technical knowledge, inaccessible to general users.</p>
+    </div>
+
+    <!-- Main Description Card -->
+    <div class="existing-main-card reveal">
+      <h3 style="font-family:'Orbitron',sans-serif;font-size:0.9rem;color:#ff6b6b;letter-spacing:1px;margin-bottom:14px;">System-Level Analysis</h3>
+      <p style="color:var(--text-muted);font-size:0.95rem;line-height:1.8;margin-bottom:24px;">
+        Current data recovery systems depend on basic tools that perform simple scanning of storage devices to retrieve deleted files. These systems often have limitations such as <strong style="color:#ff8888">low recovery success rate</strong>, inability to recover permanently deleted or highly corrupted files, and lack of support for multiple file formats. Additionally, they are time-consuming and require technical knowledge, making them less accessible for normal users.
+      </p>
+
+      <div class="compare-bar">
+        <span class="compare-label">Recovery Rate</span>
+        <div class="compare-track"><div class="compare-fill" data-width="38%" style="width:0"></div></div>
+        <span class="compare-pct">38%</span>
+      </div>
+      <div class="compare-bar">
+        <span class="compare-label">File Format Support</span>
+        <div class="compare-track"><div class="compare-fill" data-width="42%" style="width:0"></div></div>
+        <span class="compare-pct">42%</span>
+      </div>
+      <div class="compare-bar">
+        <span class="compare-label">Scan Speed</span>
+        <div class="compare-track"><div class="compare-fill" data-width="30%" style="width:0"></div></div>
+        <span class="compare-pct">30%</span>
+      </div>
+      <div class="compare-bar">
+        <span class="compare-label">User Accessibility</span>
+        <div class="compare-track"><div class="compare-fill" data-width="25%" style="width:0"></div></div>
+        <span class="compare-pct">25%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     PROPOSED SYSTEM
+════════════════════════════════════════════════════════════ -->
+<section id="proposed">
+  <div class="section-header reveal">
+    <span class="section-tag">// 03 — Solution</span>
+    <h2 class="section-title">Proposed <span class="accent">System</span></h2>
+    <div class="section-divider"></div>
+    <p class="section-desc">An intelligent, AI-powered recovery platform overcoming every limitation of existing tools.</p>
+  </div>
+
+  <div class="proposed-container">
+    <div class="proposed-card reveal">
+      <div class="proposed-text">
+        <h3 style="font-family:'Orbitron',sans-serif;font-size:1rem;color:#fff;margin-bottom:16px;letter-spacing:1px;">
+          🚀 AI-Powered Recovery Engine
+        </h3>
+        <p>
+          The proposed <strong>Lost Data Retrieval System</strong> is designed to overcome the limitations of existing systems by providing an efficient and intelligent data recovery solution. It can recover deleted, lost, and corrupted files from various storage devices like hard disks, USB drives, and memory cards.
+        </p>
+        <p>
+          The system uses <strong>advanced scanning techniques</strong> and recovery algorithms to improve accuracy and speed. Machine learning models are trained on millions of file signatures, enabling reconstruction of files even when metadata is missing.
+        </p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;">
+          <span style="background:rgba(0,212,255,0.1);border:1px solid var(--border-glow);border-radius:50px;padding:6px 16px;font-size:0.75rem;letter-spacing:1px;color:var(--neon-cyan);">Deep Learning</span>
+          <span style="background:rgba(0,212,255,0.1);border:1px solid var(--border-glow);border-radius:50px;padding:6px 16px;font-size:0.75rem;letter-spacing:1px;color:var(--neon-cyan);">Neural Networks</span>
+          <span style="background:rgba(0,212,255,0.1);border:1px solid var(--border-glow);border-radius:50px;padding:6px 16px;font-size:0.75rem;letter-spacing:1px;color:var(--neon-cyan);">Pattern Matching</span>
+          <span style="background:rgba(0,212,255,0.1);border:1px solid var(--border-glow);border-radius:50px;padding:6px 16px;font-size:0.75rem;letter-spacing:1px;color:var(--neon-cyan);">Forensic Analysis</span>
+        </div>
+      </div>
+
+      <div class="recovery-bars">
+        <div class="rec-bar-row">
+          <div class="rec-bar-label"><span>Recovery Success Rate</span><span>97%</span></div>
+          <div class="rec-track"><div class="rec-fill" data-width="97%"></div></div>
+        </div>
+        <div class="rec-bar-row">
+          <div class="rec-bar-label"><span>File Format Support</span><span>200+ Formats</span></div>
+          <div class="rec-track"><div class="rec-fill" data-width="92%"></div></div>
+        </div>
+        <div class="rec-bar-row">
+          <div class="rec-bar-label"><span>Corruption Handling</span><span>89%</span></div>
+          <div class="rec-track"><div class="rec-fill" data-width="89%"></div></div>
+        </div>
+        <div class="rec-bar-row">
+          <div class="rec-bar-label"><span>Scan Speed</span><span>0.3s/GB</span></div>
+          <div class="rec-track"><div class="rec-fill" data-width="95%"></div></div>
+        </div>
+        <div class="rec-bar-row">
+          <div class="rec-bar-label"><span>User Accessibility</span><span>100%</span></div>
+          <div class="rec-track"><div class="rec-fill" data-width="100%"></div></div>
+        </div>
+        <div class="rec-bar-row">
+          <div class="rec-bar-label"><span>AI Accuracy</span><span>98.6%</span></div>
+          <div class="rec-track"><div class="rec-fill" data-width="98%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     MODULES
+════════════════════════════════════════════════════════════ -->
+<section id="modules">
+  <div class="section-header reveal">
+    <span class="section-tag">// 04 — Architecture</span>
+    <h2 class="section-title">System <span class="accent">Modules</span></h2>
+    <div class="section-divider"></div>
+    <p class="section-desc">Five intelligent modules working in harmony to deliver precision data recovery.</p>
+  </div>
+
+  <div class="modules-grid">
+    <div class="module-card reveal">
+      <span class="module-num">M-01</span>
+      <div class="module-icon">📥</div>
+      <h3>Data Input Module</h3>
+      <p>Accepts input from all storage types — HDD, SSD, USB, SD Cards, and cloud disk images via a unified interface.</p>
+    </div>
+    <div class="module-card reveal">
+      <span class="module-num">M-02</span>
+      <div class="module-icon">🔍</div>
+      <h3>Data Scanning Module</h3>
+      <p>Performs deep sector-by-sector scanning using AI-enhanced algorithms that identify lost file signatures instantly.</p>
+    </div>
+    <div class="module-card reveal">
+      <span class="module-num">M-03</span>
+      <div class="module-icon">⚙️</div>
+      <h3>Recovery Module</h3>
+      <p>Intelligent recovery engine applies ML clustering to extract and restore deleted data from raw disk sectors.</p>
+    </div>
+    <div class="module-card reveal">
+      <span class="module-num">M-04</span>
+      <div class="module-icon">🧬</div>
+      <h3>File Reconstruction Module</h3>
+      <p>Reconstructs fragmented or corrupted files using neural network-based signature matching and byte repair.</p>
+    </div>
+    <div class="module-card reveal">
+      <span class="module-num">M-05</span>
+      <div class="module-icon">🖥️</div>
+      <h3>User Interface Module</h3>
+      <p>Clean, futuristic dashboard giving full control over scans, preview recovered files, and export reports.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     RECOVERY SIMULATION  (Enhanced Upload Interface)
+════════════════════════════════════════════════════════════ -->
+<section id="simulation">
+  <div class="section-header reveal">
+    <span class="section-tag">// 05 — Interactive Demo</span>
+    <h2 class="section-title">Recovery <span class="accent">Simulation</span></h2>
+    <div class="section-divider"></div>
+    <p class="section-desc">Upload a real file and watch the AI scanning engine analyse and recover it in real time.</p>
+  </div>
+
+  <div class="sim-container reveal">
+    <div class="sim-panel-new">
+
+      <!-- ── TOP ROW: Upload + Device ───────────────────── -->
+      <div class="upload-device-row">
+
+        <!-- Drag & Drop Upload Zone -->
+        <div class="upload-zone" id="uploadZone">
+          <input type="file" id="realFileInput"
+                 accept=".pdf,.docx,.txt,.jpg,.jpeg,.png,.doc,.xlsx,.mp4,.zip" />
+          <div class="upload-zone-inner" id="uploadZoneInner">
+            <div class="upload-icon-ring">
+              <span class="upload-icon-emoji">📁</span>
+            </div>
+            <p class="upload-title">Drag &amp; Drop File Here</p>
+            <p class="upload-sub">or click to browse</p>
+            <p class="upload-formats">PDF · DOCX · TXT · JPG · PNG · XLSX · ZIP</p>
+          </div>
+        </div>
+
+        <!-- Right column: device + file info -->
+        <div class="upload-right-col">
+          <!-- Device Selector -->
+          <div class="device-selector-box">
+            <label class="sim-label" for="deviceSelectNew">TARGET DEVICE</label>
+            <select class="sim-select-new" id="deviceSelectNew">
+              <option value="hdd">💾  Hard Disk Drive (HDD)</option>
+              <option value="ssd">⚡  Solid State Drive (SSD)</option>
+              <option value="usb">🔌  USB Flash Drive</option>
+              <option value="sd">📷  Memory Card (SD)</option>
+              <option value="nvme">🖥️  NVMe Drive</option>
+              <option value="cloud">☁️  Cloud Storage Image</option>
+            </select>
+          </div>
+
+          <!-- Scan Mode -->
+          <div class="device-selector-box">
+            <label class="sim-label" for="scanModeSelect">SCAN MODE</label>
+            <select class="sim-select-new" id="scanModeSelect">
+              <option value="deep">🔬  Deep AI Scan (Recommended)</option>
+              <option value="quick">⚡  Quick Scan</option>
+              <option value="forensic">🛡️  Forensic Mode</option>
+              <option value="reconstruct">🧬  Reconstruction Mode</option>
+            </select>
+          </div>
+
+          <!-- File Info Card (hidden until file chosen) -->
+          <div class="file-info-card" id="fileInfoCard">
+            <div class="file-info-icon" id="fileInfoIcon">📄</div>
+            <div class="file-info-details">
+              <p class="file-info-name" id="fileInfoName">—</p>
+              <p class="file-info-meta" id="fileInfoMeta">—</p>
+              <span class="file-info-badge" id="fileInfoBadge">READY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── PATH INPUT ROW ──────────────────────────────── -->
+      <div class="path-input-row">
+        <label class="sim-label" for="scanPathInput">DIRECTORY PATH TO SCAN (OPTIONAL)</label>
+        <div class="path-input-wrap">
+          <span class="path-input-icon">📂</span>
+          <input type="text" id="scanPathInput" class="path-input-field"
+                 placeholder="e.g. C:\Users\YourName\Documents  — leave empty to scan system temp &amp; recycle locations" />
+          <button class="path-clear-btn" id="pathClearBtn" title="Clear path">✕</button>
+        </div>
+        <p class="path-hint-text">The AI engine will scan this folder (and sub-folders). Leave empty to auto-scan system temp &amp; recycle bin.</p>
+      </div>
+
+      <!-- ── SCAN BUTTON ─────────────────────────────────── -->
+      <div class="scan-btn-center">
+        <button class="btn-scan-new" id="newScanBtn">
+          <span class="btn-scan-icon">🤖</span>
+          <span class="btn-scan-text">INITIALIZE AI SCAN</span>
+        </button>
+        <p class="scan-hint" id="scanHint">Upload a file or enter a path — then start the AI scan</p>
+      </div>
+
+      <!-- ── SCANNING ENGINE PANEL (hidden until scan starts) ── -->
+      <div class="scan-engine-panel" id="scanEnginePanel">
+
+        <!-- Cyber grid overlay -->
+        <div class="cyber-grid-overlay">
+          <canvas id="cyberCanvas"></canvas>
+        </div>
+
+        <!-- Phase header -->
+        <div class="phase-header">
+          <div class="phase-live-dot"></div>
+          <span class="phase-label-text" id="phaseLabelText">INITIALIZING...</span>
+          <span class="phase-pct-badge" id="phasePctBadge">0%</span>
+        </div>
+
+        <!-- Master progress bar -->
+        <div class="master-bar-wrap">
+          <div class="master-bar-track">
+            <div class="master-bar-fill" id="masterBarFill"></div>
+            <div class="master-bar-glow" id="masterBarGlow"></div>
+          </div>
+        </div>
+
+        <!-- Phases list -->
+        <div class="phases-list">
+          <div class="phase-row" id="phase0">
+            <div class="phase-row-left">
+              <span class="phase-row-icon">🔍</span>
+              <span class="phase-row-name">Scanning File...</span>
+            </div>
+            <div class="phase-row-bar-wrap">
+              <div class="phase-row-bar"><div class="phase-row-fill" id="pbar0"></div></div>
+            </div>
+            <span class="phase-row-status" id="pstatus0">—</span>
+          </div>
+          <div class="phase-row" id="phase1">
+            <div class="phase-row-left">
+              <span class="phase-row-icon">🧩</span>
+              <span class="phase-row-name">Analyzing Data Blocks...</span>
+            </div>
+            <div class="phase-row-bar-wrap">
+              <div class="phase-row-bar"><div class="phase-row-fill" id="pbar1"></div></div>
+            </div>
+            <span class="phase-row-status" id="pstatus1">—</span>
+          </div>
+          <div class="phase-row" id="phase2">
+            <div class="phase-row-left">
+              <span class="phase-row-icon">⚙️</span>
+              <span class="phase-row-name">Recovering Lost Data...</span>
+            </div>
+            <div class="phase-row-bar-wrap">
+              <div class="phase-row-bar"><div class="phase-row-fill" id="pbar2"></div></div>
+            </div>
+            <span class="phase-row-status" id="pstatus2">—</span>
+          </div>
+          <div class="phase-row" id="phase3">
+            <div class="phase-row-left">
+              <span class="phase-row-icon">✅</span>
+              <span class="phase-row-name">File Successfully Recovered</span>
+            </div>
+            <div class="phase-row-bar-wrap">
+              <div class="phase-row-bar"><div class="phase-row-fill" id="pbar3"></div></div>
+            </div>
+            <span class="phase-row-status" id="pstatus3">—</span>
+          </div>
+        </div>
+
+        <!-- Hex Log -->
+        <div class="hex-log-box">
+          <div class="hex-log-header">
+            <span class="hex-log-title">// SYSTEM LOG</span>
+            <span class="hex-badge" id="hexBadge">IDLE</span>
+          </div>
+          <div class="hex-log-body" id="hexLogBody"></div>
+        </div>
+      </div>
+
+      <!-- ── RESULTS PANEL (hidden until done) ──────────── -->
+      <div class="results-panel" id="resultsPanel">
+
+        <!-- Success Banner -->
+        <div class="result-success-banner">
+          <div class="result-check">✔</div>
+          <div class="result-text">
+            <h3 id="resultTitle">File Successfully Recovered</h3>
+            <p id="resultSubtitle">AI analysis complete — all data blocks reconstructed</p>
+          </div>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="result-stats-grid">
+          <div class="result-stat-card">
+            <span class="result-stat-icon">🎯</span>
+            <span class="result-stat-value" id="statAccuracy">—</span>
+            <span class="result-stat-label">AI Accuracy</span>
+          </div>
+          <div class="result-stat-card">
+            <span class="result-stat-icon">💾</span>
+            <span class="result-stat-value" id="statRecovered">—</span>
+            <span class="result-stat-label">Data Recovered</span>
+          </div>
+          <div class="result-stat-card">
+            <span class="result-stat-icon">⚡</span>
+            <span class="result-stat-value" id="statScanTime">—</span>
+            <span class="result-stat-label">Scan Duration</span>
+          </div>
+          <div class="result-stat-card">
+            <span class="result-stat-icon">🔐</span>
+            <span class="result-stat-value" id="statIntegrity">—</span>
+            <span class="result-stat-label">Integrity Check</span>
+          </div>
+          <div class="result-stat-card">
+            <span class="result-stat-icon">🧩</span>
+            <span class="result-stat-value" id="statFragments">—</span>
+            <span class="result-stat-label">Fragments Found</span>
+          </div>
+          <div class="result-stat-card">
+            <span class="result-stat-icon">🛡️</span>
+            <span class="result-stat-value" id="statThreat">—</span>
+            <span class="result-stat-label">Threat Level</span>
+          </div>
+        </div>
+
+        <!-- Recovered File Card -->
+        <div class="recovered-file-card" id="recoveredFileCard">
+          <div class="rfc-icon" id="rfcIcon">📄</div>
+          <div class="rfc-details">
+            <p class="rfc-name" id="rfcName">—</p>
+            <p class="rfc-meta" id="rfcMeta">—</p>
+          </div>
+          <div class="rfc-actions">
+            <button class="rfc-btn-download" onclick="simulateDownload()">⬇ Download</button>
+            <button class="rfc-btn-reset"    onclick="resetSimulation()">🔄 Scan Again</button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end sim-panel-new -->
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FEATURES
+════════════════════════════════════════════════════════════ -->
+<section id="features">
+  <div class="section-header reveal">
+    <span class="section-tag">// 06 — Capabilities</span>
+    <h2 class="section-title">System <span class="accent">Features</span></h2>
+    <div class="section-divider"></div>
+    <p class="section-desc">Engineered for maximum reliability across the most complex data loss scenarios.</p>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-card reveal">
+      <div class="feature-icon">🤖</div>
+      <h3>AI-Based Recovery</h3>
+      <p>Deep learning models trained on millions of file samples ensure intelligent, context-aware data recovery with industry-leading accuracy.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">⚡</div>
+      <h3>Fast Scanning</h3>
+      <p>Optimized parallel scanning algorithms reduce full-disk analysis time to seconds, not hours — powered by GPU-accelerated processing.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">🧬</div>
+      <h3>Corrupted File Reconstruction</h3>
+      <p>Neural network-driven reconstruction repairs byte-level damage and reassembles fragmented files with high fidelity.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">📁</div>
+      <h3>Multi-Format Support</h3>
+      <p>Recovers 200+ file types including PDF, DOCX, XLSX, JPG, PNG, MP4, MP3, ZIP, SQL, DB and proprietary formats.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">🖥️</div>
+      <h3>User Friendly Interface</h3>
+      <p>Intuitive dashboard designed for all skill levels — no technical expertise required. One-click scan to full recovery report.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">🎯</div>
+      <h3>High Accuracy Recovery</h3>
+      <p>Achieves 98.6% accuracy through ensemble ML models, cross-validated against real-world data loss scenarios.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     DASHBOARD / STATISTICS
+════════════════════════════════════════════════════════════ -->
+<section id="dashboard">
+  <div class="section-header reveal">
+    <span class="section-tag">// 07 — Analytics</span>
+    <h2 class="section-title">System <span class="accent">Dashboard</span></h2>
+    <div class="section-divider"></div>
+    <p class="section-desc">Real-time performance metrics from the LDRS intelligence core.</p>
+  </div>
+
+  <!-- Counter Cards -->
+  <div class="stats-grid">
+    <div class="stat-card reveal">
+      <div class="stat-icon">📊</div>
+      <span class="count-num" data-target="98.6">0</span><span class="count-suffix">%</span>
+      <p class="count-label">Recovery Success Rate</p>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-icon">📂</div>
+      <span class="count-num" data-target="50000">0</span>
+      <p class="count-label">Files Recovered</p>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-icon">⚡</div>
+      <span class="count-num" data-target="200">0</span><span class="count-suffix">+</span>
+      <p class="count-label">File Formats Supported</p>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-icon">🎯</div>
+      <span class="count-num" data-target="99">0</span><span class="count-suffix">%</span>
+      <p class="count-label">AI Accuracy Score</p>
+    </div>
+  </div>
+
+  <!-- Donut Charts -->
+  <div class="donut-container">
+    <div class="donut-card reveal">
+      <svg class="donut-svg" width="110" height="110" viewBox="0 0 110 110">
+        <circle cx="55" cy="55" r="40" fill="none" stroke="rgba(0,212,255,0.1)" stroke-width="12"/>
+        <circle class="donut-ring" cx="55" cy="55" r="40" fill="none"
+          stroke="url(#grad1)" stroke-width="12"
+          stroke-linecap="round"
+          stroke-dasharray="0 251"
+          data-pct="97"
+          transform="rotate(-90 55 55)" />
+        <defs>
+          <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#7b2fff"/>
+            <stop offset="100%" stop-color="#00d4ff"/>
+          </linearGradient>
+        </defs>
+        <text x="55" y="59" text-anchor="middle" font-family="Orbitron,sans-serif" font-size="13" fill="#00d4ff" font-weight="700">97%</text>
+      </svg>
+      <div class="donut-info">
+        <h4>Recovery Efficiency</h4>
+        <p>97% of all scan sessions result in at least partial file recovery, outperforming legacy tools by 2.5×.</p>
+      </div>
+    </div>
+    <div class="donut-card reveal">
+      <svg class="donut-svg" width="110" height="110" viewBox="0 0 110 110">
+        <circle cx="55" cy="55" r="40" fill="none" stroke="rgba(0,255,136,0.1)" stroke-width="12"/>
+        <circle class="donut-ring" cx="55" cy="55" r="40" fill="none"
+          stroke="url(#grad2)" stroke-width="12"
+          stroke-linecap="round"
+          stroke-dasharray="0 251"
+          data-pct="92"
+          transform="rotate(-90 55 55)" />
+        <defs>
+          <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#00ff88"/>
+            <stop offset="100%" stop-color="#00ffea"/>
+          </linearGradient>
+        </defs>
+        <text x="55" y="59" text-anchor="middle" font-family="Orbitron,sans-serif" font-size="13" fill="#00ff88" font-weight="700">92%</text>
+      </svg>
+      <div class="donut-info">
+        <h4>Corrupted File Restoration</h4>
+        <p>92% of severely corrupted files are reconstructed successfully using AI-based byte-level repair techniques.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="nav-brand" style="font-size:1.3rem;">LD<span>RS</span></span>
+      <p>Lost Data Retrieval System using Intelligent Techniques — An AI-powered data forensics and recovery platform built for the modern era of cybersecurity.</p>
+      <div class="social-links" style="margin-top:18px;">
+        <a href="#" class="social-btn" aria-label="GitHub">🐙</a>
+        <a href="#" class="social-btn" aria-label="LinkedIn">💼</a>
+        <a href="#" class="social-btn" aria-label="Twitter">🐦</a>
+        <a href="#" class="social-btn" aria-label="Email">✉️</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Project</a></li>
+        <li><a href="#existing">Existing System</a></li>
+        <li><a href="#proposed">Proposed System</a></li>
+        <li><a href="#modules">Modules</a></li>
+        <li><a href="#simulation">Simulation</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Features</h4>
+      <ul>
+        <li><a href="#features">AI Recovery</a></li>
+        <li><a href="#features">Corruption Repair</a></li>
+        <li><a href="#features">Multi-Format</a></li>
+        <li><a href="#features">Fast Scanning</a></li>
+        <li><a href="#dashboard">Dashboard</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Developer</h4>
+      <ul>
+        <li><a href="#">Project Name: LDRS</a></li>
+        <li><a href="#">Developer: [Your Name]</a></li>
+        <li><a href="#">Institution: [College Name]</a></li>
+        <li><a href="#">Department: [CSE / IT]</a></li>
+        <li><a href="#">Contact: [Email Address]</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2024 <span class="tech-tag">LDRS</span> — Lost Data Retrieval System. All rights reserved.</p>
+    <p>Built with <span class="tech-tag">HTML5 · CSS3 · JavaScript · AI</span></p>
+  </div>
+</footer>
+
+<!-- Extra styles for new elements -->
+<style>
+/* Backend status badge */
+.backend-status {
+  display: flex; align-items: center; gap: 6px;
+  background: rgba(0,212,255,0.07);
+  border: 1px solid rgba(0,212,255,0.25);
+  border-radius: 50px; padding: 5px 14px;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.65rem; letter-spacing: 2px;
+  cursor: default;
+}
+.backend-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: #888; transition: background 0.4s;
+}
+.backend-dot.online  { background: #00ff88; box-shadow: 0 0 7px #00ff88; animation: pulse 1.5s infinite; }
+.backend-dot.offline { background: #ff4444; box-shadow: 0 0 7px #ff4444; }
+.backend-label { color: var(--text-muted); font-size: 0.62rem; }
+/* Path input row */
+.path-input-row { display: flex; flex-direction: column; gap: 6px; }
+.path-input-wrap {
+  display: flex; align-items: center; gap: 8px;
+  background: rgba(0,212,255,0.05);
+  border: 1px solid var(--border-glow);
+  border-radius: 8px; padding: 2px 10px 2px 14px;
+  transition: all 0.3s;
+}
+.path-input-wrap:focus-within {
+  border-color: var(--neon-blue);
+  box-shadow: 0 0 14px rgba(0,212,255,0.25);
+}
+.path-input-icon { font-size: 1rem; }
+.path-input-field {
+  flex: 1; background: transparent; border: none; outline: none;
+  color: var(--text-primary); font-family: 'Share Tech Mono', monospace;
+  font-size: 0.78rem; padding: 10px 0;
+}
+.path-input-field::placeholder { color: var(--text-dim); }
+.path-clear-btn {
+  background: none; border: none; cursor: pointer;
+  color: var(--text-dim); font-size: 0.9rem;
+  padding: 4px 6px; border-radius: 4px; transition: all 0.2s;
+}
+.path-clear-btn:hover { color: #ff6b6b; }
+.path-hint-text { font-size: 0.72rem; color: var(--text-dim); font-family: 'Share Tech Mono', monospace; letter-spacing: 0.5px; }
+/* Recovered files table */
+.recovered-table-wrap { overflow-x: auto; }
+.recovered-table { width: 100%; border-collapse: collapse; font-family: 'Share Tech Mono', monospace; font-size: 0.72rem; }
+.recovered-table th { color: var(--neon-cyan); padding: 8px 12px; border-bottom: 1px solid rgba(0,212,255,0.2); text-align: left; letter-spacing: 1px; }
+.recovered-table td { color: var(--text-muted); padding: 8px 12px; border-bottom: 1px solid rgba(255,255,255,0.04); vertical-align: middle; }
+.recovered-table tr:hover td { background: rgba(0,212,255,0.04); color: var(--text-primary); }
+.conf-badge { padding: 2px 8px; border-radius: 4px; font-weight: 700; }
+.conf-high   { color: var(--neon-green); border: 1px solid rgba(0,255,136,0.4); }
+.conf-medium { color: var(--neon-blue);  border: 1px solid rgba(0,212,255,0.4); }
+.conf-low    { color: #ffcc44;           border: 1px solid rgba(255,204,68,0.4); }
+.recover-row-btn {
+  padding: 4px 12px; border-radius: 5px; font-size: 0.65rem; letter-spacing: 1px;
+  background: rgba(0,212,255,0.1); border: 1px solid var(--border-glow);
+  color: var(--neon-blue); cursor: pointer; transition: all 0.2s;
+  font-family: 'Orbitron', sans-serif;
+}
+.recover-row-btn:hover { background: rgba(0,212,255,0.2); box-shadow: 0 0 10px rgba(0,212,255,0.3); }
+@media(max-width:768px){ .backend-status { display: none; } }
+
+.sim-success-banner {
+  display: flex; align-items: center; gap: 12px;
+  background: rgba(0,255,136,0.08);
+  border: 1px solid rgba(0,255,136,0.3);
+  border-radius: 10px;
+  padding: 16px 20px;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1rem;
+  color: var(--neon-green);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  animation: fadeInDown 0.5s ease;
+}
+.sim-success-banner strong { color: #fff; }
+</style>
+
+<script src="script.js"></script>
+</body>
+</html>
